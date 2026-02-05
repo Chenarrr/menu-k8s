@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: menu-site
+  labels:
+    app: menu-site
+spec:
+  type: ClusterIP
+  selector:
+    app: menu-site
+  ports:
+  - port: 80
+    targetPort: 80
